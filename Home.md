@@ -26,10 +26,9 @@
 * You can find more informations about the API in the Documentation.(Soon)
 
 ## Basic PlayerController example
-This is a basic PlayerController making use of the ActorAPI functionalities
-```C#
-//This is an example of a basic PlayerController making use of the ActorAPI functionalities
+This is an example of a basic PlayerController making use of the ActorAPI functionalities, you can copy this script and attach it to the empty gameobject holding the ActorAPI you just added. (The ActorAPI model need to be a child of a Gameobject at all time)
 
+```C#
 using UnityEngine;
 using FingTools;
 
