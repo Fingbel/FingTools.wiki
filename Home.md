@@ -1,10 +1,3 @@
-## Table of contents
-1. [Installation](#installation-)
-2. [Getting Started](#Importing-Limezu-characters)
-3. [Using the Actor Editor ](#Using-the-Actor-Editor )
-4. [Using the Model Controller](#Using-the-Model-Controller)
-6. [Updating Your Package](#updating-your-package-)
-
 ## Installation 📥
 
 To include **FingTools** in your Unity project:
