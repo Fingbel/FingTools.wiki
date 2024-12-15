@@ -1,3 +1,4 @@
+See [here] (https://github.com/Fingbel/FingTools/wiki/Basic-PlayerController-script)
 ## 1 - Importing Limezu characters
 1. First click on the new FingTools tab and click on Importer -> Character Importer
 ![FingToolbar](https://github.com/user-attachments/assets/3e3cd929-0113-42a4-aac4-d6f33f8a5531)
