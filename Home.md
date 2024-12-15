@@ -15,10 +15,11 @@
 
 
 ## 3 - Getting Started with the ActorAPI
-* Now that you have some actor presets to use you can right click any GameObject in your scene and attach an ActorAPI to it (in the Fingtools sub-menu).    
+* Now that you have some actor presets to use you can right click any GameObject in your scene and attach an ActorAPI to it.
 ![PrefabContext](https://github.com/user-attachments/assets/9c214ebf-f995-4bec-bf04-fae8b258017d)
 
 * With the ActorAPI attached and selected, in the inspector you can select one of the actor preset to be used.
+![ActorPresetSelected](https://github.com/user-attachments/assets/a9689f1d-65ca-459f-9de8-4d7aa111c434)
 
 ## 4 - Using the ActorAPI in code
 * Once you have a reference to the ActorAPI you can make call to interact with it.
