@@ -22,4 +22,4 @@
 ## 4 - Using the ActorAPI in code
 * Once you have a reference to the ActorAPI you can make call to interact with it.
 * You can find more informations about the API in the Documentation.(Soon)
-
+* You can check an example of a PlayerController script using ActorAPI functionalities [Here](https://github.com/Fingbel/FingTools/wiki/Basic-PlayerController-script)
