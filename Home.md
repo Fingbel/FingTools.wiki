@@ -14,7 +14,7 @@
 
 ## 3 - Getting Started with the ActorAPI
 * Now that you have some actor presets to use you can right click any GameObject in your scene and attach an ActorAPI to it.  
-![PrefabContext](https://github.com/user-attachments/assets/9c214ebf-f995-4bec-bf04-fae8b258017d)
+![PrefabContext](https://github.com/user-attachments/assets/9c214ebf-f995-4bec-bf04-fae8b258017d)  
 **NOTE : The ActorAPI gameobject should never be the root object and should always have a parent gameobject.**
 
 * With the ActorAPI attached and selected, in the inspector you can select one of the actor preset you created to be used.
