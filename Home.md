@@ -10,7 +10,9 @@
 ## 2 - Using the Actor Editor
 * After you finished to import you have access to the Actor Editor window in the FingTools tab.  
 * In this window you can create and modify actor presets to be used by the Model Controllers at runtime.  
+![ActorEditor](https://github.com/user-attachments/assets/ec4f2e26-b139-4dce-9b89-d148eca0a8ad)
 * Every actor preset is saved as a scriptable object in your resource folder.
+
 
 ## 3 - Getting Started with the ActorAPI
 * Now that you have some actor presets to use you can right click any GameObject in your scene and attach an ActorAPI to it (in the Fingtools sub-menu).  
