@@ -1,5 +1,5 @@
 ## Basic PlayerController example
-This is an example of a basic PlayerController making use of the ActorAPI functionalities, you can copy this script and attach it to the Gameobject holding the ActorAPI you just added (see [Here](https://github.com/Fingbel/FingTools/wiki#3---getting-started-with-the-actorapi) for more details.) 
+This is an example of a basic PlayerController making use of the ActorAPI functionalities, you can copy this script and attach it to the Gameobject holding the ActorAPI you just added (see [here](https://github.com/Fingbel/FingTools/wiki#3---getting-started-with-the-actorapi) for more details.) 
 
 ```C#
 using UnityEngine;
