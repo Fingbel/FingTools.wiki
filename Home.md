@@ -1,20 +1,20 @@
-## Importing Limezu characters 🚀
+## 1 - Importing Limezu characters 🚀
 1. First click on the new FingTools tab and click on Importer -> Character Importer
 2. Select the moderninterior.zip file you downloaded from itch.io Limezu's page
 3. Select the size of sprite you want to import
 4. Click Import
 (This process can take a while as the tool is unzipping/slicing/importing and building a SpriteLibraryAsset for every single entry)
 
-## Using the Actor Editor 🧩
+## 2 - Using the Actor Editor 🧩
 * After you finished to import you have access to the Actor Editor window in the FingTools tab.  
 * In this window you can create and modify actor presets to be used by the Model Controllers at runtime.  
 * Every actor preset is saved as a scriptable object in your resource folder.
 
-## Getting Started with the ActorAPI 🧑
+## 3 - Getting Started with the ActorAPI 🧑
 * Now that you have some actor presets to use you can right click any GameObject in your scene and attach an ActorAPI to it(in the Fingtools sub-menu).  
 * With the ActorAPI attached and selected, in the inspector you can select one of the actor preset to be used.
 
-## Using the ActorAPI in code
+## 4 - Using the ActorAPI in code
 * Once you have a reference to the ActorAPI you can make call to interact with it.
 * You can find more informations about the API in the Documentation.
 * To use in conjonction with the API calls, you can use the auto-generated Enums to find any asset.
