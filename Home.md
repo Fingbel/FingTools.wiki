@@ -24,7 +24,6 @@
 ## 4 - Using the ActorAPI in code
 * Once you have a reference to the ActorAPI you can make call to interact with it.
 * You can find more informations about the API in the Documentation.(Soon)
-* To use in conjonction with the API calls, you can use the auto-generated Enums to find any asset.
 
 ## Basic PlayerController example
 This is a basic PlayerController making use of the ActorAPI functionalities
