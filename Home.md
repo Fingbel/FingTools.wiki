@@ -1,17 +1,3 @@
-## Installation 📥
-
-To include **FingTools** in your Unity project:
-
-1. Open your Unity project.
-2. Go to **Window** > **Package Manager**.
-3. Click on the **+** button in the top-left corner and select **"Add package from Git URL..."**.
-4. Paste the following link:
-```shell
-https://github.com/Fingbel/FingTools.git
-```
-6. Click **Add**.
-
-
 ## Importing Limezu characters 🚀
 1. First click on the new FingTools tab and click on Importer -> Character Importer
 2. Select the moderninterior.zip file you downloaded from itch.io Limezu's page
