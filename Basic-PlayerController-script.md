@@ -32,7 +32,7 @@ public class PlayerController : MonoBehaviour
         }
         if(Input.GetKeyDown(KeyCode.A))
         {
-            actorAPI.RemoveBodyPart(CharSpriteType.Accessories);         
+            actorAPI.RemoveBodyPart(ActorSpriteType.Accessories);         
         }
     }
 
@@ -58,5 +58,6 @@ public class PlayerController : MonoBehaviour
         }
     }
 }
+
 
 ```
