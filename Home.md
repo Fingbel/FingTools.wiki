@@ -85,6 +85,3 @@ public class PlayerController : MonoBehaviour
 }
 
 ```
-## Credits
-
-Special thanks to the creator of **Modern Interiors**, [Limezu](https://limezu.itch.io/)
