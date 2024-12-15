@@ -4,7 +4,7 @@
 2. Select the moderninterior.zip file you downloaded from itch.io Limezu's page
 3. Select the size of sprite you want 
 4. Click "Import Assets".  
-![CharacterImporter](https://github.com/user-attachments/assets/3b845887-7f16-48c5-8149-c2ef0e30a8aa)
+![CharacterImporter](https://github.com/user-attachments/assets/3b845887-7f16-48c5-8149-c2ef0e30a8aa)  
 (This process can take a while as the tool is unzipping/slicing/importing and building a SpriteLibraryAsset for every single entry)
 
 ## 2 - Using the Actor Editor
