@@ -19,10 +19,20 @@
 * With the ActorAPI attached and selected, in the inspector you can select one of the actor preset you created to be used.
 ![ActorPresetSelected](https://github.com/user-attachments/assets/a9689f1d-65ca-459f-9de8-4d7aa111c434)
 
-* By attaching a MonoBehavior script on the parent of the ActorAPI gameobject, you just need to get a reference of the API and you can start making call to it 
-'''C#
+* By attaching a MonoBehaviour script on the parent of the ActorAPI gameobject, you just need to get a reference of the API and you can start making call to it. You can either make it a [SerializedField] and fill it via the inspector or grab it in code like this :
+```C#
+public class MyMonoBehaviourScript: MonoBehaviour
+{
+    
+    private ActorAPI actorAPI;
+    
 
-'''
+    private void Awake() 
+    {
+        actorAPI = GetComponentInChildren<ActorAPI>();
+    }
+}
+```
 ## 4 - Using the ActorAPI in code
 * Once you have a reference to the ActorAPI you can make call to interact with it.
 * You can find more informations about the API in the Documentation.(Soon)
