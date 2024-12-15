@@ -8,7 +8,7 @@
 (This process can take a while as the tool is unzipping/slicing/importing and building a SpriteLibraryAsset for every single entry)
 
 ## 2 - Using the Actor Editor
-* After you finished to import you have access to the Actor Editor window in the FingTools tab.  
+* After you finished importing,the Actor Editor window in the FingTools tab become available.  
 * In this window you can create and modify actor presets to be used by the Model Controllers at runtime.  
 ![ActorEditor](https://github.com/user-attachments/assets/ec4f2e26-b139-4dce-9b89-d148eca0a8ad)
 * Every actor preset is saved as a scriptable object in your resource folder.
