@@ -1,5 +1,5 @@
 ## 1 - Importing Limezu characters
-1. First click on the new FingTools tab and click on Importer -> Character Importer
+1. First click on the FingTools tab and click on Importer -> Character Importer
 ![FingToolbar](https://github.com/user-attachments/assets/3e3cd929-0113-42a4-aac4-d6f33f8a5531)
 2. Select the moderninterior.zip file you downloaded from [Limezu's itch.io](https://limezu.itch.io/moderninteriors)
 3. Select the size of sprite you want to use
