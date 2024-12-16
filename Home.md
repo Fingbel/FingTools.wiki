@@ -35,5 +35,5 @@ public class MyMonoBehaviourScript: MonoBehaviour
 }
 ```
 ## 4 - Using the ActorAPI in code
-* You can check an example of a basic PlayerController script which fully use the ActorAPI functionalities [Here](https://github.com/Fingbel/FingTools/wiki/Basic-PlayerController-script)
+* You can check an example of a basic PlayerController script which use the ActorAPI functionalities [Here](https://github.com/Fingbel/FingTools/wiki/Basic-PlayerController-script)
 * You can find more informations about the API in the Documentation. (In Construction)
