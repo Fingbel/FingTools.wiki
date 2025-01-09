@@ -22,7 +22,7 @@ The **TiledImporter** feature allows importing tilesets from zip files, generati
 - Ensure that the tileset zip files are correctly named:
   - **moderninteriors-win.zip** for interiors.
   - **modernexteriors-win.zip** for exteriors.
-- The auto-fix textures feature requires **SuperTiled2Unity**.
+- The tool requires **SuperTiled2Unity**, if it isn't detected you'll be able to install in in one click.
 - The Tiled project file will be generated in `Assets/FingTools/Tiled/` with the Unity product name.
 
 ---
