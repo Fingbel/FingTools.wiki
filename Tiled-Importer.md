@@ -16,9 +16,6 @@ The **TiledImporter** feature allows importing tilesets from zip files, generati
    - Provide the path to the Tiled executable.
    - Visit the Tiled website to download it.
 
-### Clear Tiled Path:
-1. Go to **Tools > Clear Tiled Path** to clear the saved path of the Tiled executable.
-
 ---
 
 ## Additional Notes
