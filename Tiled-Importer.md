@@ -2,8 +2,6 @@
 
 The **TiledImporter** feature allows importing tilesets from zip files, generating TSX files for the imported tilesets, and creating a Tiled project file. It also includes tools to check and open the Tiled application.
 
----
-
 ## How to Use
 
 ### Import Tilesets:
