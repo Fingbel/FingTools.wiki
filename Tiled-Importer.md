@@ -4,13 +4,6 @@ The **TiledImporter** feature allows importing tilesets from zip files, generati
 
 ---
 
-## Main Files
-- **TiledImporter.cs**
-- **TiledImporterEditorWindow.cs**
-- **TiledLinker.cs**
-
----
-
 ## How to Use
 
 ### Import Tilesets:
